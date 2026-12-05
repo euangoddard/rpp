@@ -1,5 +1,5 @@
 ---
-title: Ultimate Pork Belly Roost
+title: Ultimate Pork Belly Roast
 slug: "ultimate-pork-belly-roast"
 serves: 6-8
 prep: 25 min
