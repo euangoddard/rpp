@@ -4,7 +4,7 @@ slug: "victoria-sponge"
 serves: 12
 tags:
   - Baking
-  - Desserts
+  - Dessert
 ---
 
 ## Ingredients

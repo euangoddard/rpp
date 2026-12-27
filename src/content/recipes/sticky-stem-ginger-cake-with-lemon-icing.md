@@ -4,7 +4,7 @@ slug: "sticky-stem-ginger-cake-with-lemon-icing"
 serves: 8-10
 tags:
   - Baking
-  - Desserts
+  - Dessert
 ---
 
 ## Ingredients

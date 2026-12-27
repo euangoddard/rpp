@@ -4,7 +4,7 @@ slug: "sweetcorn-fitters"
 serves: 4
 tags:
   - Leftovers
-  - Starters
+  - Starter
   - Vegetarian
 ---
 

@@ -4,7 +4,7 @@ slug: "mango-pear-and-ginger-crumble"
 serves: 4
 tags:
   - Crumble
-  - Desserts
+  - Dessert
 ---
 
 ## Ingredients

@@ -3,7 +3,7 @@ title: Iced Strawberry Parfait With Malibu Salsa
 slug: "iced-strawberry-parfait-with-malibu-salsa"
 serves: 8
 tags:
-  - Desserts
+  - Dessert
 ---
 
 ## Ingredients

@@ -3,7 +3,7 @@ title: Torrijas
 slug: "torrijas"
 serves: 4
 tags:
-  - Desserts
+  - Dessert
 ---
 
 ## Ingredients

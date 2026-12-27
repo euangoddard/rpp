@@ -3,7 +3,7 @@ title: Bruschettas With Goats' Cheese, Basil And Tomato
 slug: "bruschettas-with-goats-cheese-basil-and-tomato"
 serves: 4-6
 tags:
-  - Starters
+  - Starter
   - Vegetarian
 ---
 

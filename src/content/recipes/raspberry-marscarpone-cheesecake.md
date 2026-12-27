@@ -3,7 +3,7 @@ title: Raspberry & Mascarpone Cheesecake
 slug: "raspberry-marscarpone-cheesecake"
 serves: 16
 tags:
-  - Desserts
+  - Dessert
 ---
 
 ## Ingredients

@@ -4,7 +4,7 @@ slug: "classic-scones-with-jam-clotted-cream"
 serves: 8
 tags:
   - Baking
-  - Desserts
+  - Dessert
 ---
 
 ## Ingredients

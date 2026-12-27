@@ -3,7 +3,7 @@ title: Raspberry Parfait
 slug: "raspberry-parfait"
 serves: 4-6
 tags:
-  - Desserts
+  - Dessert
 ---
 
 ## Ingredients

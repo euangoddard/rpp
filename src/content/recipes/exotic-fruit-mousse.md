@@ -3,7 +3,7 @@ title: Exotic Fruit Mousse
 slug: "exotic-fruit-mousse"
 serves: 4
 tags:
-  - Desserts
+  - Dessert
 ---
 
 ## Ingredients

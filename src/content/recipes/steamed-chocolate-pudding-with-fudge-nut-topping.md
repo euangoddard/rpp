@@ -3,7 +3,7 @@ title: Steamed Chocolate Pudding with Fudge Nut Topping
 slug: "steamed-chocolate-pudding-with-fudge-nut-topping"
 serves: 4-6
 tags:
-  - Desserts
+  - Dessert
 ---
 
 ## Ingredients

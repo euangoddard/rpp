@@ -3,7 +3,7 @@ title: Jam sponge pudding
 slug: jam-sponge-pudding
 serves: 8
 tags:
-  - Desserts
+  - Dessert
 ---
 
 ## Ingredients

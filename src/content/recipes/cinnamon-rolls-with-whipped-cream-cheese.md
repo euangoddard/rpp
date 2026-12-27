@@ -4,7 +4,7 @@ slug: "cinnamon-rolls-with-whipped-cream-cheese"
 serves: 8
 tags:
   - Baking
-  - Desserts
+  - Dessert
 ---
 
 ## Ingredients

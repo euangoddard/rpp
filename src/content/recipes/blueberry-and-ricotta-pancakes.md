@@ -3,7 +3,7 @@ title: Blueberry And Ricotta Pancakes
 slug: "blueberry-and-ricotta-pancakes"
 serves: 3-4
 tags:
-  - Desserts
+  - Dessert
 ---
 
 ## Ingredients

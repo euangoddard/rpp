@@ -3,7 +3,7 @@ title: Treacle Tarts
 slug: "treacle-tarts"
 serves: 8
 tags:
-  - Desserts
+  - Dessert
 ---
 
 ## Ingredients

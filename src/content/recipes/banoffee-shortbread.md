@@ -4,7 +4,7 @@ slug: "banoffee-shortbread"
 serves: 12
 tags:
   - Baking
-  - Desserts
+  - Dessert
 ---
 
 ## Ingredients

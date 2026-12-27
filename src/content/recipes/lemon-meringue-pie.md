@@ -3,7 +3,7 @@ title: Lemon Meringue Pie
 slug: "lemon-meringue-pie"
 serves: 10-12
 tags:
-  - Desserts
+  - Dessert
 ---
 
 ## Ingredients

@@ -3,7 +3,7 @@ title: Mushrooms With Goat's Cheese And Spinach
 slug: "mushrooms-with-goats-cheese-and-spinach"
 serves: 4
 tags:
-  - Starters
+  - Starter
   - Vegetarian
 ---
 

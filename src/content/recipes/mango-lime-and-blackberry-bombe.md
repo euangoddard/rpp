@@ -3,7 +3,7 @@ title: Mango, Lime And Blackberry Bombe
 slug: "mango-lime-and-blackberry-bombe"
 serves: 8-10
 tags:
-  - Desserts
+  - Dessert
 ---
 
 ## Ingredients

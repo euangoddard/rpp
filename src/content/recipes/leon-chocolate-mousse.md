@@ -4,7 +4,7 @@ slug: "leon-chocolate-mousse"
 serves: 4
 tags:
   - Chocolate Hall of Fame
-  - Desserts
+  - Dessert
   - Gluten-free
 ---
 

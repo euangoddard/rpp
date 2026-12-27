@@ -3,7 +3,7 @@ title: Rice Pudding
 slug: "rice-pudding"
 serves: 4
 tags:
-  - Desserts
+  - Dessert
 ---
 
 ## Ingredients

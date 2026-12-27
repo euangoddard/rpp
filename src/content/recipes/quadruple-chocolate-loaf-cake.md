@@ -5,7 +5,7 @@ serves: 10
 tags:
   - Baking
   - Chocolate Hall of Fame
-  - Desserts
+  - Dessert
 ---
 
 ## Ingredients

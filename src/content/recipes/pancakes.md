@@ -3,7 +3,7 @@ title: Pancakes
 slug: "pancakes"
 serves: 2-4
 tags:
-  - Desserts
+  - Dessert
 ---
 
 ## Ingredients

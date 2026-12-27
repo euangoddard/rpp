@@ -4,7 +4,7 @@ slug: "smoked-salmon-with-beetroot-vodka-creme-fraiche"
 serves: 6
 tags:
   - Fish
-  - Starters
+  - Starter
 ---
 
 ## Ingredients

@@ -5,7 +5,7 @@ serves: "10-12"
 tags:
   - Brunch
   - Crumble
-  - Desserts
+  - Dessert
 ---
 
 ## Ingredients

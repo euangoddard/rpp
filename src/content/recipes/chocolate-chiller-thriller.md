@@ -4,7 +4,7 @@ slug: "chocolate-chiller-thriller"
 serves: 6
 tags:
   - Chocolate Hall of Fame
-  - Desserts
+  - Dessert
 ---
 
 ## Ingredients

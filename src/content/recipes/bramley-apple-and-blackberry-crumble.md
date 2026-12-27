@@ -4,7 +4,7 @@ slug: "bramley-apple-and-blackberry-crumble"
 serves: 4
 tags:
   - Crumble
-  - Desserts
+  - Dessert
 ---
 
 ## Ingredients

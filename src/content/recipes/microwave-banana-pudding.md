@@ -4,7 +4,7 @@ slug: "microwave-banana-pudding"
 serves: 4-6
 tags:
   - Baking
-  - Desserts
+  - Dessert
 ---
 
 ## Ingredients

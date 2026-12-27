@@ -3,7 +3,7 @@ title: Baked Raspberry Cheesecake
 slug: "baked-raspberry-cheesecake"
 serves: 8
 tags:
-  - Desserts
+  - Dessert
 ---
 
 ## Ingredients

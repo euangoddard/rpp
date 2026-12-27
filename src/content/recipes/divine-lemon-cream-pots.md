@@ -3,7 +3,7 @@ title: Divine Lemon Cream Pots
 slug: "divine-lemon-cream-pots"
 serves: 8
 tags:
-  - Desserts
+  - Dessert
 ---
 
 ## Ingredients

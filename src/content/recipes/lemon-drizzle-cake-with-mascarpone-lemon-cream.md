@@ -4,7 +4,7 @@ slug: "lemon-drizzle-cake-with-mascarpone-lemon-cream"
 serves: 8-10
 tags:
   - Baking
-  - Desserts
+  - Dessert
 source: https://www.nigella.com/recipes/members/mum-a-lumss-lemon-drizzle-cake-with-marscarpone-lemon-cream
 ---
 

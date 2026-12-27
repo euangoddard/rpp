@@ -4,7 +4,7 @@ slug: "tuna-and-vegetable-nori-rolls-with-salmon-roe"
 serves: 8
 tags:
   - Fish
-  - Starters
+  - Starter
 ---
 
 ## Ingredients

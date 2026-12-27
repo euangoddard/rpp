@@ -3,7 +3,7 @@ title: Flummery
 slug: flummery
 serves: 6-8
 tags:
-  - Desserts
+  - Dessert
 ---
 
 ## Ingredients

@@ -3,7 +3,7 @@ title: Semifreddo Al Torroncino
 slug: "semifreddo-al-torroncino"
 serves: 6
 tags:
-  - Desserts
+  - Dessert
 ---
 
 ## Ingredients

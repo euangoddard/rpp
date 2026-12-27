@@ -3,7 +3,7 @@ title: Apple Cheesecake
 slug: "apple-cheesecake"
 serves: 8-10
 tags:
-  - Desserts
+  - Dessert
 ---
 
 ## Ingredients

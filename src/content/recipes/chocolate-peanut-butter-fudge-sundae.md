@@ -3,7 +3,7 @@ title: Chocolate Peanut Butter Fudge Sundae
 slug: chocolate-peanut-butter-fudge-sundae
 serves: 6
 tags:
-  - Desserts
+  - Dessert
   - Chocolate Hall of Fame
 ---
 

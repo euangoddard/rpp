@@ -4,7 +4,7 @@ slug: "apple-pear-and-walnut-crumble"
 serves: 4-6
 tags:
   - Crumble
-  - Desserts
+  - Dessert
 ---
 
 ## Ingredients

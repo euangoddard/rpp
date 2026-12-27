@@ -3,7 +3,7 @@ title: Blueberry And White Chocolate Cheesecake
 slug: "blueberry-and-white-chocolate-cheesecake"
 serves: 8-10
 tags:
-  - Desserts
+  - Dessert
 ---
 
 ## Ingredients

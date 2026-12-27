@@ -3,7 +3,7 @@ title: Smoked Salmon And King Prawn Starter
 slug: "smoked-salmon-and-king-prawn-starter"
 serves: 4
 tags:
-  - Starters
+  - Starter
 ---
 
 ## Ingredients

@@ -3,7 +3,7 @@ title: Rich Chocolate And Summer Fruits Cake
 slug: "rich-chocolate-and-summer-fruits-cake"
 serves: 8-10
 tags:
-  - Desserts
+  - Dessert
 ---
 
 ## Ingredients

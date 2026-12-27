@@ -6,7 +6,7 @@ tags:
   - Accompaniments
   - Fish
   - Soup
-  - Starters
+  - Starter
 ---
 
 ## Ingredients

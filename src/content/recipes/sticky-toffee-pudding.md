@@ -3,7 +3,7 @@ title: Sticky Toffee Pudding
 slug: "sticky-toffee-pudding"
 serves: 6
 tags:
-  - Desserts
+  - Dessert
 ---
 
 ## Ingredients

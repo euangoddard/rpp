@@ -4,7 +4,7 @@ slug: "raspberry-and-white-chocolate-tray-bake"
 serves: 16
 tags:
   - Baking
-  - Desserts
+  - Dessert
 ---
 
 ## Ingredients

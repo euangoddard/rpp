@@ -4,7 +4,7 @@ slug: "cheese-and-olive-empanadillas"
 serves: 26
 tags:
   - Canapes
-  - Starters
+  - Starter
   - Vegetarian
 ---
 

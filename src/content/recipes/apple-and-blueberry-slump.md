@@ -3,7 +3,7 @@ title: Apple And Blueberry Slump
 slug: "apple-and-blueberry-slump"
 serves: 6
 tags:
-  - Desserts
+  - Dessert
 ---
 
 ## Ingredients

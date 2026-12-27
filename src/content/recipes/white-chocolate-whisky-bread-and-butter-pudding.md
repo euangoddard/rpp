@@ -3,7 +3,7 @@ title: White Chocolate & Whisky Bread And Butter Pudding
 slug: "white-chocolate-whisky-bread-and-butter-pudding"
 serves: 6
 tags:
-  - Desserts
+  - Dessert
 ---
 
 ## Ingredients

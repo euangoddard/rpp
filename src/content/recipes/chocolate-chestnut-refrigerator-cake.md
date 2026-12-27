@@ -3,7 +3,7 @@ title: Chocolate Chestnut Refrigerator Cake
 slug: "chocolate-chestnut-refrigerator-cake"
 serves: 10-12
 tags:
-  - Desserts
+  - Dessert
 ---
 
 ## Ingredients

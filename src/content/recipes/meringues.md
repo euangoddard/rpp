@@ -3,7 +3,7 @@ title: Meringues
 slug: "meringues"
 serves: 16
 tags:
-  - Desserts
+  - Dessert
   - Leftovers
 ---
 

@@ -3,7 +3,7 @@ title: Marbled Honeycomb And Chocolate Mousse Pots
 slug: "marbled-honeycomb-and-chocolate-mousse-pots"
 serves: 6
 tags:
-  - Desserts
+  - Dessert
 ---
 
 ## Ingredients

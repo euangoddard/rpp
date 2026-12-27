@@ -3,7 +3,7 @@ title: Quick Prawn Pots
 slug: "quick-prawn-pots"
 serves: 6
 tags:
-  - Starters
+  - Starter
 ---
 
 ## Ingredients

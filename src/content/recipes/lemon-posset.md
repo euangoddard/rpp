@@ -3,7 +3,7 @@ title: Lemon Posset
 slug: "lemon-posset"
 serves: 6
 tags:
-  - Desserts
+  - Dessert
 ---
 
 ## Ingredients

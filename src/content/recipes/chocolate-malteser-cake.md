@@ -4,7 +4,7 @@ slug: "chocolate-malteser-cake"
 serves: 8-10
 tags:
   - Baking
-  - Desserts
+  - Dessert
 ---
 
 ## Ingredients

@@ -3,7 +3,7 @@ title: Raspberry And Banana Ginger Crunch
 slug: "raspberry-and-banana-ginger-crunch"
 serves: 6
 tags:
-  - Desserts
+  - Dessert
 ---
 
 ## Ingredients

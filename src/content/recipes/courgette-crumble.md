@@ -3,7 +3,7 @@ title: Courgette Crumble
 slug: "courgette-crumble"
 serves: 4
 tags:
-  - Starters
+  - Starter
   - Vegetarian
 ---
 
