@@ -6,7 +6,7 @@ description: Fetch a recipe from a web page and add it to this site as a markdow
 # Add a recipe from a web page
 
 Turn a recipe web page into one markdown file in `src/content/recipes/`, matching
-the conventions of the 345 recipes already there.
+the conventions of the recipes already there.
 
 ## 1. Fetch the page
 
@@ -106,8 +106,9 @@ Rules that matter:
 
 - **Frontmatter fields** are exactly those in `src/content.config.ts`:
   `title`, `slug` (both required), `serves` (required, string or number),
-  `tags`, and the optional `prep`, `cook`, `source`. Nothing else — an unknown
-  key fails the collection schema at build time.
+  `tags`, and the optional `prep`, `cook`, `source`. Nothing else — the schema
+  silently drops unknown keys, so a misspelt optional field is lost without a
+  build error.
 - **`slug` is quoted**, as in the bulk of the collection.
 - **`serves`** is a bare number where possible (`4`), otherwise a range
   (`4-6`) or whatever the page says (`12`, `8-10`). Convert
